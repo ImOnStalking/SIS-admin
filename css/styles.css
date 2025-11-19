@@ -1,0 +1,44 @@
+
+
+/* Custom button style */
+.btn-custom {
+    background-color: #00974c;
+    border-color: #1d4e00;
+    color: white;
+}
+
+.btn-custom:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+    color: white;
+}
+
+/* img edit profile */
+#profileimg {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+/* Activity log styling */
+.activity-log .list-group-item {
+    border-left: 4px solid #28a745;
+    margin-bottom: 5px;
+    padding: 15px;
+}
+
+.activity-log .list-group-item i {
+    margin-right: 10px;
+}
+
+/* User requests styling */
+.user-requests .list-group-item {
+    border-left: 4px solid #007bff;
+    margin-bottom: 5px;
+    padding: 15px;
+}
+
+.user-requests .list-group-item i {
+    margin-right: 10px;
+}
+
